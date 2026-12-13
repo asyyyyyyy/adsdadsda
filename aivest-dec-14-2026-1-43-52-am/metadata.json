@@ -1,0 +1,6 @@
+{
+  "name": "Aivest",
+  "description": "Portfolio & wealth management dashboard with performance analytics, algorithmic strategies, market watchlists, and ledger tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
