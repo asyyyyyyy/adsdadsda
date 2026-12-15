@@ -1,0 +1,228 @@
+{
+  "users": {
+    "iron-demo-88": {
+      "id": "iron-demo-88",
+      "isDemo": true,
+      "displayName": "Lead Engineer",
+      "badgeNumber": "88",
+      "mobile": "9175083321",
+      "inviteCode": "IR884M",
+      "sinceYear": 2026,
+      "verified": true,
+      "availableBalance": 90,
+      "todayYield": 355,
+      "totalEarned": 2060,
+      "spinsRemaining": 0,
+      "lastCheckInDate": "2026-12-15",
+      "lastCheckInAmount": 8,
+      "payoutChannel": "Maya",
+      "payoutAccountNumber": "09175083321",
+      "payoutAccountName": "Lead Engineer",
+      "activeUnits": [
+        {
+          "id": "au-4b36cc25",
+          "unitId": "m1",
+          "code": "M1",
+          "category": "CRAWLER EXCAVATOR",
+          "price": 350,
+          "dailyYield": 95,
+          "durationDays": 30,
+          "daysElapsed": 0,
+          "totalEarned": 0,
+          "purchasedAt": "2026-12-15T11:11:31.094Z",
+          "imageKey": "excavator"
+        },
+        {
+          "id": "au-iron-1",
+          "unitId": "m1",
+          "code": "M1",
+          "category": "CRAWLER EXCAVATOR",
+          "price": 350,
+          "dailyYield": 95,
+          "durationDays": 30,
+          "daysElapsed": 5,
+          "totalEarned": 475,
+          "purchasedAt": "2026-12-10T09:20:03.479Z",
+          "imageKey": "excavator"
+        },
+        {
+          "id": "au-iron-2",
+          "unitId": "m2",
+          "code": "M2",
+          "category": "ARTICULATED HAULER",
+          "price": 900,
+          "dailyYield": 260,
+          "durationDays": 30,
+          "daysElapsed": 3,
+          "totalEarned": 780,
+          "purchasedAt": "2026-12-12T09:20:03.479Z",
+          "imageKey": "hauler"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "led-832bea6c",
+          "type": "spin",
+          "title": "Works Vault Peso Spin",
+          "subtitle": "Cash Prize · ₱90",
+          "amount": 90,
+          "createdAt": "2026-12-15T11:11:34.265Z",
+          "status": "Completed"
+        },
+        {
+          "id": "led-ee94fa3d",
+          "type": "purchase",
+          "title": "Leased Equipment M1",
+          "subtitle": "CRAWLER EXCAVATOR · 30d Contract",
+          "amount": -350,
+          "createdAt": "2026-12-15T11:11:31.094Z",
+          "status": "Completed"
+        },
+        {
+          "id": "led-5eed2503",
+          "type": "deposit",
+          "title": "GCash Site Deposit",
+          "subtitle": "Instant Equipment Top-Up",
+          "amount": 350,
+          "createdAt": "2026-12-15T11:11:29.202Z",
+          "status": "Completed"
+        },
+        {
+          "id": "led-f2183442",
+          "type": "withdraw",
+          "title": "Maya Withdrawal",
+          "subtitle": "Sent to Maya ··3321",
+          "amount": -540,
+          "createdAt": "2026-12-15T10:04:25.266Z",
+          "status": "Completed"
+        },
+        {
+          "id": "led-4bcb617a",
+          "type": "spin",
+          "title": "Works Vault Spin Win",
+          "subtitle": "Vault Prize · ₱250",
+          "amount": 250,
+          "createdAt": "2026-12-15T10:03:00.054Z",
+          "status": "Completed"
+        },
+        {
+          "id": "led-2445b0d0",
+          "type": "spin",
+          "title": "Works Vault Spin Win",
+          "subtitle": "Vault Prize · ₱40",
+          "amount": 40,
+          "createdAt": "2026-12-15T10:01:22.734Z",
+          "status": "Completed"
+        },
+        {
+          "id": "led-m1",
+          "type": "yield",
+          "title": "Site Lease Settlement",
+          "subtitle": "24H Equipment Runtime · M1 + M2",
+          "amount": 355,
+          "createdAt": "2026-12-15T06:20:03.480Z",
+          "status": "Completed"
+        },
+        {
+          "id": "led-m2",
+          "type": "checkin",
+          "title": "Site Shift Check-in",
+          "subtitle": "Daily Engineering Attendance",
+          "amount": 8,
+          "createdAt": "2026-12-15T03:20:03.480Z",
+          "status": "Completed"
+        },
+        {
+          "id": "led-m3",
+          "type": "commission",
+          "title": "L1 Contractor Commission (30%)",
+          "subtitle": "Partner +63 917•••9410 leased M2",
+          "amount": 270,
+          "createdAt": "2026-12-14T09:20:03.480Z",
+          "status": "Completed"
+        },
+        {
+          "id": "led-m4",
+          "type": "purchase",
+          "title": "Leased Equipment M2",
+          "subtitle": "Articulated Hauler · 30d Contract",
+          "amount": -900,
+          "createdAt": "2026-12-12T09:20:03.480Z",
+          "status": "Completed"
+        },
+        {
+          "id": "led-m5",
+          "type": "deposit",
+          "title": "GCash Site Deposit",
+          "subtitle": "Instant Equipment Credit",
+          "amount": 1200,
+          "createdAt": "2026-12-10T09:20:03.480Z",
+          "status": "Completed"
+        }
+      ],
+      "teamMembers": [
+        {
+          "id": "tm-m1",
+          "label": "Engr. R. Soriano",
+          "mobileMasked": "+63 917•••9410",
+          "tier": "L1",
+          "invested": 900,
+          "commissionEarned": 270,
+          "activeUnits": 1,
+          "joinedAt": "2026-12-13T09:20:03.480Z"
+        },
+        {
+          "id": "tm-m2",
+          "label": "Engr. D. Reyes",
+          "mobileMasked": "+63 995•••4120",
+          "tier": "L1",
+          "invested": 350,
+          "commissionEarned": 105,
+          "activeUnits": 1,
+          "joinedAt": "2026-12-11T09:20:03.480Z"
+        },
+        {
+          "id": "tm-m3",
+          "label": "T. Castillo",
+          "mobileMasked": "+63 928•••5502",
+          "tier": "L2",
+          "invested": 350,
+          "commissionEarned": 7,
+          "activeUnits": 1,
+          "joinedAt": "2026-12-10T09:20:03.480Z"
+        }
+      ],
+      "claimedNodes": [],
+      "redeemedGiftCodes": [],
+      "notifications": [
+        {
+          "id": "notif-ec5302",
+          "title": "GCash Deposit Confirmed",
+          "body": "₱350 credited to your Available Balance.",
+          "time": "Just now",
+          "read": false
+        },
+        {
+          "id": "notif-m1",
+          "title": "Site Machinery Online",
+          "body": "M1 Crawler Excavator and M2 Articulated Hauler are generating ₱355/day.",
+          "time": "1h ago",
+          "read": false
+        },
+        {
+          "id": "notif-m2",
+          "title": "Works Vault Spins Ready",
+          "body": "2 Works Vault wheel spins are available in your contractor console.",
+          "time": "4h ago",
+          "read": false
+        }
+      ],
+      "passwordHash": "ad1ac3d6acd4bff50b1769beff9024ef19b795d08b9d8ae1aa7cf49492577083c7701c066c3a961c109fa043e0c629c626fcea2f4be4b55f7df11c3f382202e3",
+      "passwordSalt": "bffe93a2247539434fecfb31e8c07d6e"
+    }
+  },
+  "mobileToUserId": {},
+  "inviteToUserId": {
+    "IR884M": "iron-demo-88"
+  }
+}

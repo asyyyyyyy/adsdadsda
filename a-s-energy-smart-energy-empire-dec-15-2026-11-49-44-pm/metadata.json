@@ -1,0 +1,6 @@
+{
+  "name": "A&S Energy — Smart Energy Empire",
+  "description": "Smart clean energy unit portfolio, real-time solar and BESS yield telemetry, team grid rewards, and payout management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
